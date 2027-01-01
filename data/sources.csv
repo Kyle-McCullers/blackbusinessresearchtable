@@ -5,9 +5,9 @@ atlanta_aabe,Atlanta Office of Contract Compliance (AABE),MBE,city,GA,Atlanta,86
 baltimore_mwboo,Baltimore MWBOO,MWBE,city,MD,Baltimore,661,0,661,2026-06-14
 ca_mbe,California DGS Certified MBE (2026 snapshot),MBE,statewide,CA,,959,0,959,2026-06-13
 chicago_mwbe,Chicago M/W/DBE,MWBE,city,IL,Chicago,1811,0,1811,2026-06-14
-ct_das_smbe,Connecticut DAS Supplier Diversity,MBE,statewide,CT,,516,194,147,2026-10-16
+ct_das_smbe,Connecticut DAS Supplier Diversity,MBE,statewide,CT,,532,207,0,2027-01-01
 dc_ucp,DC UCP DBE,DBE,transportation,DC,,1796,0,1796,2026-06-14
-de_osd,Delaware Office of Supplier Diversity,MWBE,statewide,DE,,335,0,0,2026-10-16
+de_osd,Delaware Office of Supplier Diversity,MWBE,statewide,DE,,387,0,88,2027-01-01
 fl_mbe,Florida OSD Certified MBE (African American),MBE,statewide,FL,,1898,0,1898,2026-06-13
 hawaii_dbe,Hawaii DOT DBE,DBE,transportation,HI,,11,0,11,2026-06-14
 houston_obo,Houston Office of Business Opportunity MWBE,MWBE,city,TX,Houston,2224,0,2224,2026-06-14

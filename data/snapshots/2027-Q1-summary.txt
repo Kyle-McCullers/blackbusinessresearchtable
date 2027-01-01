@@ -1,0 +1,14 @@
+BBRT Quarterly Pipeline — 2027-Q1
+Run date: 2027-01-01
+
+Listings in snapshot: 36542
+Firms (listings matched on normalized name + ZIP): 33641; headline count (not formerly certified): 33439
+  of which formerly certified (kept in the record, excluded from the headline count): 207
+Records dropped from prior snapshot: 0
+
+Sources run (2): ct_das_smbe, de_osd
+Sources failed (2): sc_smbcc, tx_hub
+Sources carried forward (22): al_ombe, ar_mwbe, atlanta_aabe, baltimore_mwboo, ca_mbe, chicago_mwbe, dc_ucp, de_osd, fl_mbe, hawaii_dbe, houston_obo, in_idoa, ma_sdo, md_mbe, nc_hub, nv_dbe, nyc_mwbe, or_cobid, pa_ucp_dbe, sc_smbcc, tx_hub, va_swam
+Records retained from prior snapshot, not re-observed this run: 35711
+Sources flagged (2): sc_smbcc (failed), tx_hub (failed)
+Retention policy: a business once recorded is never removed; see DECISIONS.md.
